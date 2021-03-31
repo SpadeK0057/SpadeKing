@@ -11,6 +11,7 @@ module.exports = (env, argv) => {
     output: {
       filename: '[name].[contenthash:6].js',
       chunkFilename: '[name].[contenthash:6].js',
+      publicPath: 'https://spadek0057.github.io/',
     },
     ...(dev ? { devtool: 'eval-cheap-module-source-map' } : {}),
     devServer: {
@@ -118,9 +119,9 @@ module.exports = (env, argv) => {
         filename: './index.html',
         title: 'SpadeKing',
         url: 'https://spadek0057.github.io/',
-        ogImage: './ogimage.jpg',
-        faviconSvg: './favicon.svg',
-        faviconIco: './favicon.ico',
+        ogImage: 'https://spadek0057.github.io/ogimage.jpg',
+        faviconSvg: 'https://spadek0057.github.io/favicon.svg',
+        faviconIco: 'https://spadek0057.github.io/favicon.ico',
         description:
           "Web-based open source HD clone of 3DO and NWC's 2000 card game SpadeKing",
       }),
