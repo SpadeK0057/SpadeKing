@@ -1,6 +1,6 @@
 {
   "name": "spadeking",
-  "version": "1.0.0-alpha.7",
+  "version": "1.0.0-beta.1",
   "description": "A turn-based strategy card game. Build your tower, defend your walls and compete for resources.",
   "repository": {
     "type": "git",
