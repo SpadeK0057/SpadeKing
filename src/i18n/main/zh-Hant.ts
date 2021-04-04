@@ -40,9 +40,9 @@ export const i18n = {
 
   ERATHIAN: '使用埃拉西亞文字 [%s]（只對拉丁字母有效）',
 
-  'SpadeKing': '魔幻牌HD',
+  'SpadeKing': 'SpadeKing',
 
-  DESC: 'Web 瀏覽器版本的 3DO/NWC 2000年卡牌遊戲魔幻牌的開源高畫質克隆',
+  DESC: '回合制策略卡牌遊戲。建造高塔，守衛城牆，爭奪資源。',
 
   'Please go to %s to view more information, star the repo and follow %s there.':
     '請訪問%s檢視更多資訊，歡迎給其加星並關注%s。',

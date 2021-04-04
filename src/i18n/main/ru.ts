@@ -41,7 +41,7 @@ export const i18n = {
 
   ERATHIAN: 'Использовать Эрафийский [%s] (только для латиницы)', //probably not needed in RU locale at all
 
-  'SpadeKing': 'Аркомаг HD', // "Аркомаг" name is well known in Russia in its RU version, since just like Gwent (known in Russia as Гвинт), it was first introduced as a minigame inside another game, so they had to translate the name  
+  'SpadeKing': 'SpadeKing',
 
   DESC:
     "опенсорсная веб-версия игры SpadeKing, выпущенной 3DO и New World Computing в 2000 году", //name already mentions it's HD, and "SpadeKing" fits perfectly here in english
