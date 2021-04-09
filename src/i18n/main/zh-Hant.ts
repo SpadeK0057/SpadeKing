@@ -60,4 +60,7 @@ export const i18n = {
     '沒有任何牌可以使用或丟棄，你的對手被迫投降了',
   'With no usable or discardable card, you have surrendered':
     '沒有任何牌可以使用或丟棄，你被迫投降了',
+
+  'Please rotate your device to landscape mode':
+    '請將您的裝置旋轉到橫向模式',
 }
