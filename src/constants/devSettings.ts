@@ -20,3 +20,5 @@ export const tutorialImageUrl = new URL(
   '../../misc/readme_images/manual.jpg',
   import.meta.url,
 ).href
+
+export const localstorageName = 'spadekingls'
