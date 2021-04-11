@@ -15,3 +15,8 @@ export const noAiExtraDelay = true
 export const aiExtraDelay = 5000
 
 export const canDiscardUndiscardableWhenDDP = false
+
+export const tutorialImageUrl = new URL(
+  '../../misc/readme_images/manual.jpg',
+  import.meta.url,
+).href
