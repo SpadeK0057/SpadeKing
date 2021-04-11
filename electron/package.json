@@ -1,0 +1,49 @@
+{
+  "name": "spadeking-desktop",
+  "version": "1.0.0",
+  "description": "Web-based open source HD clone of 3DO and NWC's 2000 card game SpadeKing",
+  "main": "main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SpadeK0057/SpadeKing"
+  },
+  "scripts": {
+    "start": "electron ./main.js",
+    "dist": "rimraf dist && electron-builder build --win --publish never",
+    "deploy": "rimraf dist && electron-builder build --win --publish always"
+  },
+  "keywords": [
+    "SpadeKing",
+    "card",
+    "game",
+    "might and magic",
+    "3do",
+    "nwc",
+    "rpg",
+    "minigame",
+    "clone",
+    "hd",
+    "remake",
+    "remaster",
+    "react game"
+  ],
+  "author": "SpadeK0057 <romanpodolski363@gmail.com>",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^12.0.2",
+    "electron-builder": "^22.10.5",
+    "rimraf": "^3.0.2"
+  },
+  "build": {
+    "productName": "SpadeKing",
+    "appId": "com.SpadeK0057.SpadeKing",
+    "win": {
+      "target": "nsis",
+      "icon": "favicon.png"
+    },
+    "mac": {
+      "category": "public.app-category.games"
+    }
+  }
+}
