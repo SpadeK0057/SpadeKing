@@ -22,3 +22,7 @@ export const tutorialImageUrl = new URL(
 ).href
 
 export const localstorageName = 'spadekingls'
+
+export const localstorageVersionName = 'spadekingls_ver'
+
+export const localstorageMinVer = '1.0.0-beta.27'
