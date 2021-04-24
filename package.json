@@ -30,6 +30,7 @@
     "preversion": "git diff-index --quiet HEAD --",
     "postversion": "git push --follow-tags"
   },
+  "homepage": "https://spadek0057.github.io/",
   "keywords": ["spadeking", "strategy", "card game", "react", "webrtc"],
   "maintainers": ["SpadeK0057 <romanpodolski363@gmail.com>"],
   "license": "MIT",
