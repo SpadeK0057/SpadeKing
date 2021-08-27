@@ -72,8 +72,8 @@ export const i18n = {
   'You and your opponent are disconnected. Please go to "Preferences" and start a new game.':
     'Вы и ваш оппонент отключены. Пожалуйста, перейдите в раздел "Настройки" и начните новую игру.',
 
-  'Multiplayer Mode is experimental and unstable':
-    'Многопользовательский режим является экспериментальным и нестабилен',
+  'Multiplayer Mode is experimental and works only for users behind non-symmetric NAT':
+    'Многопользовательский режим является экспериментальным и работает только для пользователей за несимметричным NAT',
 
   Reset: 'Сброс',
   'Apply & New Game': 'Применить и начать игру', // or "Начать игру!"
@@ -89,8 +89,7 @@ export const i18n = {
 
   'SpadeKing': 'SpadeKing',
 
-  DESC:
-    'опенсорсная веб-версия игры SpadeKing, выпущенной 3DO и New World Computing в 2000 году',
+  DESC: 'Пошаговая карточная стратегия. Стройте башню, защищайте стены и собирайте ресурсы.',
 
   'Please go to %s to view more information (including %s1), star the repo and follow %s2 there.':
     'Чтобы узнать больше (включая %s1), посетите %s, добавьте репозиторий в избранное и подпишитесь на %s2.',

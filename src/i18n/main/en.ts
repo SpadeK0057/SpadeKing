@@ -74,8 +74,8 @@ export const i18n = {
   'You and your opponent are disconnected. Please go to "Preferences" and start a new game.':
     'You and your opponent are disconnected. Please go to "Preferences" and start a new game.',
 
-  'Multiplayer Mode is experimental and unstable':
-    'Multiplayer Mode is experimental and unstable',
+  'Multiplayer Mode is experimental and works only for users behind non-symmetric NAT':
+    'Multiplayer Mode is experimental and works only for users behind non-symmetric NAT',
 
   Reset: 'Reset',
   'Apply & New Game': 'Apply & New Game',
@@ -91,8 +91,7 @@ export const i18n = {
 
   'SpadeKing': 'SpadeKing',
 
-  DESC:
-    "Web-based open source HD clone of 3DO and NWC's 2000 card game SpadeKing",
+  DESC: 'A turn-based strategy card game. Build your tower, defend your walls and compete for resources.',
 
   'Please go to %s to view more information (including %s1), star the repo and follow %s2 there.':
     'Please go to %s to view more information (including %s1), star the repo and follow %s2 there.',
