@@ -3,7 +3,7 @@ export default {
   name: 'SpadeKing',
   short_name: 'SpadeKing',
   description:
-    "Web-based open source HD clone of 3DO and NWC's 2000 card game SpadeKing",
+    "Web-based open source HD clone of 3DO and NWC's 2000 card game SpadeKing. Desktop or mobile Android iOS. Online or offline PWA. Multiplayer mode available",
   lang: 'en-US',
   display: 'standalone',
   orientation: 'landscape',
