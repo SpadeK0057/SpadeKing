@@ -50,17 +50,17 @@ Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografic
 
 ### Other Free License Images
 
-* https://pixabay.com/vectors/laurel-wreath-wreath-accolade-150577/ Pixabay License
-* https://pixabay.com/vectors/trophy-achievement-award-cup-merit-153395/ Pixabay License
-* https://www.svgrepo.com/svg/211751/maps-and-flags-surrender CC0 Public Domain
-* https://commons.wikimedia.org/wiki/File:Speaker_Icon.svg Public Domain
-* https://github.com/mui-org/material-ui/blob/master/packages/mui-icons-material/material-icons/settings_24px.svg MIT License
-* https://commons.wikimedia.org/wiki/File:VisualEditor_-_Icon_-_Help.svg MIT License
-* https://www.svgrepo.com/svg/75085/full-screen CC0 Public Domain
-* https://www.svgrepo.com/svg/278790/handshake CC0 Public Domain
-* https://www.svgrepo.com/svg/110620/phone-with-big-screen CC0 Public Domain
-* https://www.svgrepo.com/svg/27492/mouse CC0 Public Domain
-* https://www.svgrepo.com/svg/29760/press-button CC0 Public Domain
+- https://pixabay.com/vectors/laurel-wreath-wreath-accolade-150577/ Pixabay License
+- https://pixabay.com/vectors/trophy-achievement-award-cup-merit-153395/ Pixabay License
+- https://www.svgrepo.com/svg/211751/maps-and-flags-surrender CC0 Public Domain
+- https://commons.wikimedia.org/wiki/File:Speaker_Icon.svg Public Domain
+- https://github.com/mui-org/material-ui/blob/master/packages/mui-icons-material/material-icons/settings_24px.svg MIT License
+- https://commons.wikimedia.org/wiki/File:VisualEditor_-_Icon_-_Help.svg MIT License
+- https://www.svgrepo.com/svg/75085/full-screen CC0 Public Domain
+- https://www.svgrepo.com/svg/278790/handshake CC0 Public Domain
+- https://www.svgrepo.com/svg/110620/phone-with-big-screen CC0 Public Domain
+- https://www.svgrepo.com/svg/27492/mouse CC0 Public Domain
+- https://www.svgrepo.com/svg/29760/press-button CC0 Public Domain
 
 The animations of the button icons, brick.svg, gem.svg, recruit.svg, the game ending svgs are developed by Tom Chen and licensed under the [MIT license](#mit-license).
 
@@ -82,6 +82,6 @@ GitHub Logo Usage: https://github.com/logos
 
 ### Unknown Original Author and/or Unknown License, Fair-use
 
-* explosion.png
-* firework.png
-* Fat Number font
+- explosion.png
+- firework.png
+- Fat Number font
