@@ -110,7 +110,7 @@ export const i18n = {
   Help: 'Hilfe',
   'Toggle Full Screen': 'Vollbild umschalten',
 
-  ERATHIAN: 'Erathian [%s] verwenden (nur für lateinische Buchstaben)',
+  ERATHIAN: 'Erathian [%s] verwenden (nur Sprachen mit lateinischer Schrift)',
 
   'SpadeKing': 'SpadeKing',
 
