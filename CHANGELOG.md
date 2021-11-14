@@ -6,20 +6,27 @@ _Go to https://spadek0057.github.io/ and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> t
 
 ## v1.2.0 (in progress)
 
-- Campaign Mode, Update to rxjs 7, i18n (update, + uk), etc.
-- (issue list; PR list)
+- Campaign Mode
+- Update to rxjs 7
+- I18N (update, + uk)
 
 ## v1.1.0 (2021-09-26)
 
-- AI level, Pixelation Mode, i18n (update, + ja), etc.
-- (issue list; PR list)
+- AI level
+- Pixelation Mode
+- I18N (update, + ja)
 
 ## v1.0.0 (2021-07-19)
 
-- Basic features, Multiplayer Mode, bug fixes, i18n (update, + cs, es, it, pl, pt-BR, ru), etc.
-- (issue list; PR list)
+- Basic features
+- Mobile screen adaptation
+- PWA
+- Manual image
+- Multiplayer Mode
+- Bug fixes
+- I18N (update, + cs, es, it, pl, pt-BR, ru)
 
 ## v1.0.0-beta.1 (2021-04-01)
 
-- Very basic unstable version, i18n (en, fr, de, zh-Hans, zh-Hant)
-- (issue list; PR list)
+- Very basic unstable version
+- I18N (en, fr, de, zh-Hans, zh-Hant)
