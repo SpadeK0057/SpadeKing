@@ -7,6 +7,8 @@ _Go to https://spadek0057.github.io/ and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> t
 ## v1.3.0 (in progress)
 
 - Campaign Mode
+- Stereo audio panning
+- More visual options
 
 ## v1.2.0 (2021-11-15)
 
