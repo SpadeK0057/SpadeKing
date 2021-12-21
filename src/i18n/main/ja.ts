@@ -50,7 +50,7 @@ export const i18n = {
   'Choose a Tavern (Preset Preferences)': '居酒屋を選ぶ（プリセット設定）',
   'Castle in Enroth': 'エンロスの城',
   Antagarich: 'アンタガリッチ',
-  Jadame: 'ジャダメ',
+  Jadame: 'ジャデイム',
   Default: 'デフォルト',
   Customized: 'カスタマイズ',
 
