@@ -6,7 +6,6 @@ _Go to https://spadek0057.github.io/ and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> t
 
 ## v1.4.0 (in progress)
 
-- Campaign Mode
 - Update to Tailwind CSS 3
 - PWA update from network
 
