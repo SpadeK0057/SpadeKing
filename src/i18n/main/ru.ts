@@ -138,6 +138,7 @@ export const i18n = {
   Help: 'Помощь',
   'Toggle Full Screen': 'Полноэкранный режим',
 
+  'Bold font': 'Жирный шрифт',
   ERATHIAN: 'Использовать Эрафийский [%s] (только языки латинской графики)',
 
   'SpadeKing': 'SpadeKing',
