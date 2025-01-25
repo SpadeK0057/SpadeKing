@@ -4,9 +4,12 @@ _Summary of changes for major & minor releases. For details, click the version n
 
 _Go to https://spadek0057.github.io/ and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> to clear the cache files & reload the webpage to have the latest version._
 
-## v1.4.0 (in progress)
+## v1.4.0 (2025-01-25)
 
-- Update to Tailwind CSS 3
+- Fix iOS 13+ long press to discard a card, landscape notice
+- Disable animation, bold font options
+- All cards unusable, victory condition tooltips
+- Update many dependent libraries (but not all to the latest)
 - PWA update from network
 
 ## v1.3.0 (2021-12-07)
