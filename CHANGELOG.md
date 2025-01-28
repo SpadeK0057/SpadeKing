@@ -4,10 +4,10 @@ _Summary of changes for major & minor releases. For details, click the version n
 
 _Go to https://spadek0057.github.io/ and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> to clear the cache files & reload the webpage to have the latest version._
 
-## v1.5.0 (2025-01-28) (in progress)
+## v1.5.0 (2025-?-?) (in progress)
 
 - Debounced number input (#81)
-- LTR / Arabic support
+- LTR / Arabic support (#90)
 - CI update, replace husky git hooks by my own script
 
 ## v1.4.0 ([2025-01-25](https://github.com/SpadeK0057/SpadeKing/commit/552bf596a98d403310345efe7afc7c067938d489))
