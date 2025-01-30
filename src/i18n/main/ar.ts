@@ -112,7 +112,7 @@ export const i18n = {
   Help: 'مساعدة',
   'Toggle Full Screen': 'تبديل ملء الشاشة',
   'Bold font': 'خط عريض',
-  ERATHIAN: 'استخدم Erathian [%s] (لغات الكتابة اللاتينية فقط)',
+  ERATHIAN: 'استخدم Erathian %s (لغات الكتابة اللاتينية فقط)',
   'SpadeKing': 'SpadeKing',
   DESC: 'لعبة بطاقات استراتيجية بالتناوب. ابنِ برجك ودافع عن أسوارك وتنافس على الموارد.',
   'Please go to %s to view more information (including %s1), star the repo and follow %s2 there.':

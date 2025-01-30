@@ -32,7 +32,7 @@ export const i18n = {
   'Your %sp': 'Ваши %sp', // Your bricks
   "Opponent's %sp": '%sp противника', // Opponent's bricks
 
-  '%s1. Reach %s2 to win': '%s1. Достань %s2, чтобы выиграть', // Your tower/bricks/gems/recruits. Reach 100 to win
+  '%s1. Reach %s2 to win': '%s1. Достань %s2, чтобы выиграть', // Your tower/bricks/gems/recruits = n. Reach 100 to win
 
   // %s = 'quarry', %ss = 'brick', %sp = 'bricks'
   '%s (%ss production)': '%s (%ss производство)', // quarry (brick production)
@@ -141,7 +141,7 @@ export const i18n = {
   'Toggle Full Screen': 'Полноэкранный режим',
 
   'Bold font': 'Жирный шрифт',
-  ERATHIAN: 'Использовать Эрафийский [%s] (только языки латинской графики)',
+  ERATHIAN: 'Использовать Эрафийский %s (только языки латинской графики)',
 
   'SpadeKing': 'SpadeKing',
 

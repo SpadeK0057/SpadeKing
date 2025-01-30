@@ -8,6 +8,7 @@ _Go to https://spadek0057.github.io/ and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> t
 
 - Debounced number input (#81)
 - LTR / Arabic support (#90)
+- Fix and improve a11y
 - CI update, replace husky git hooks by my own script
 
 ## v1.4.0 ([2025-01-25](https://github.com/SpadeK0057/SpadeKing/commit/552bf596a98d403310345efe7afc7c067938d489))
