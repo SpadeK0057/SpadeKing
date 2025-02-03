@@ -4,7 +4,7 @@ SpadeKing is maintained by [SpadeK0057](https://github.com/SpadeK0057). The orig
 
 ## MIT License
 
-Copyright (c) 2021 Tom Chen (tomchen.org)
+Copyright (c) Tom Chen (tomchen.org)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -36,16 +36,16 @@ See [dist](https://github.com/arcomage/arcomage.github.io/tree/gh-pages)/\*.js.L
 
 ### SVG Animated Birds
 
-Copyright (c) 2021 Steven Roberts (https://codepen.io/matchboxhero/pen/RLebOY), [MIT License](#mit-license)
+Copyright (c) 2021 Steven Roberts ([CodePen](https://codepen.io/matchboxhero/pen/RLebOY)), [MIT License](#mit-license)
 
 ### Roboto Condensed Font
 
-Copyright (c) Christian Robertson et al. (https://fonts.google.com/specimen/Roboto+Condensed) (https://github.com/googlefonts/roboto)  
+Copyright (c) Christian Robertson et al. ([Google Fonts - Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed))  
 Licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
-### Alegreya Medium font
+### Alegreya Medium Font
 
-Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)  
+Copyright 2011 The Alegreya Project Authors ([GitHub - Alegreya](https://github.com/huertatipografica/Alegreya))  
 [SIL Open Font License, Version 1.1](https://github.com/huertatipografica/Alegreya/blob/master/LICENSE.md).
 
 ### Other Free License Images
@@ -62,17 +62,17 @@ Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografic
 - https://www.svgrepo.com/svg/27492/mouse CC0 Public Domain
 - https://www.svgrepo.com/svg/29760/press-button CC0 Public Domain
 
-The animations of the button icons, brick.svg, gem.svg, recruit.svg, the game ending svgs are developed by Tom Chen and licensed under the [MIT license](#mit-license).
+The animations of the button icons, brick.svg, gem.svg, recruit.svg, and the game ending SVGs are developed by Tom Chen and licensed under the [MIT License](#mit-license).
 
-_(\* Uploaded before 15 January 2019, on which day Pixabay changed the license for all uploaded images and videos from CC0 to Pixabay License ([2019-01-14](https://web.archive.org/web/20190114121522/https://pixabay.com/) & [2019-01-15](https://web.archive.org/web/20190115202135/https://pixabay.com/) Pixabay homepage archive), therefore should be considered as being licensed under CC0)_
+_(\* Uploaded before January 15, 2019, when Pixabay changed the license for all uploaded images and videos from CC0 to the Pixabay License ([2019-01-14](https://web.archive.org/web/20190114121522/https://pixabay.com/) & [2019-01-15](https://web.archive.org/web/20190115202135/https://pixabay.com/) Pixabay homepage archive). As such, these assets should be considered as licensed under CC0.)_
 
 ### Erathian Font
 
 Erathian letters' shapes:  
-Copyright (c) New World Computing, Inc., The 3DO Company and Ubisoft Entertainment S.A.  
+Copyright (c) New World Computing, Inc., The 3DO Company, and Ubisoft Entertainment S.A.  
 Proprietary
 
-Erathian font (https://github.com/might-and-magic/erathian-font/):  
+Erathian font ([GitHub - Erathian Font](https://github.com/might-and-magic/erathian-font/)):  
 Copyright (c) 2008-2020 Tom CHEN (tomchen.org)  
 [SIL Open Font License, Version 1.1](https://github.com/might-and-magic/erathian-font/blob/master/OFL.txt).
 
@@ -80,9 +80,9 @@ Copyright (c) 2008-2020 Tom CHEN (tomchen.org)
 
 ### GitHub Logos
 
-GitHub Logo Usage: https://github.com/logos
+GitHub Logo Usage: [GitHub Logos](https://github.com/logos)
 
-### Unknown Original Author and/or Unknown License, Fair-use
+### Unknown Original Author and/or Unknown License, Fair-Use
 
 - explosion.png
 - firework.png
