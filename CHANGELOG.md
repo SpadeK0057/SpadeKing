@@ -7,8 +7,8 @@ _To ensure you're using the latest version, open the game and press <kbd>Ctrl</k
 ## v1.5.0 (2025-?-?) (in progress)
 
 - Full control with mouse, touch device, keyboard, or gamepad 🖱️📱⌨️🎮 ([instructions](gamecontrols.md))
-- Show reasons for win/loss/draw
-- Optimize AnimatedNumber & lang change
+- At game end screen, show reasons for win/loss/draw, add "Review cards" button
+- Optimize AnimatedNumber, Tower/Wall/card anim, & lang change
 - Debounced number input
 - LTR / Arabic support
 - Fixes and improvements to accessibility (a11y)
