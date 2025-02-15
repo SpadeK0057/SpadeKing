@@ -4,11 +4,15 @@ _Summary of changes for major & minor releases. For detailed changes, click the 
 
 _To ensure you're using the latest version, open the game and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> to clear the cache and reload the webpage._
 
-## v1.5.0 (2025-?-?) (in progress)
+## v1.6.0 (2025-?-?) (in progress)
 
-- Full control with mouse, touch device, keyboard, or gamepad 🖱️📱⌨️🎮 ([instructions](gamecontrols.md))
+
+## v1.5.0 (2025-02-15)
+
+- Upgrade of libraries (react 19, redux 5, rxjs 7.8, etc.), use [React Compiler](https://react.dev/learn/react-compiler) for optimization
+- Full control with mouse, touch device, keyboard, or gamepad 🖱️📱⌨️🎮 ([instructions](gamecontrols.md)) (gamepad has basic support and is not fully finished)
 - At game end screen, show reasons for win/loss/draw, add "Review cards" button
-- Optimize AnimatedNumber, Tower/Wall/card anim, & lang change
+- Optimize AnimatedNumber, Tower/Wall/card anim, lang change, etc.
 - Debounced number input
 - LTR / Arabic support
 - Fixes and improvements to accessibility (a11y)
