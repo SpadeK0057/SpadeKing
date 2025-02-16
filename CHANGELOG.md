@@ -7,15 +7,15 @@ _To ensure you're using the latest version, open the game and press <kbd>Ctrl</k
 ## v1.6.0 (2025-?-?) (in progress)
 
 
-## v1.5.0 (2025-02-15)
+## v1.5.0 (2025-02-17)
 
 - Upgrade of libraries (react 19, redux 5, rxjs 7.8, etc.), use [React Compiler](https://react.dev/learn/react-compiler) for optimization
 - Full control with mouse, touch device, keyboard, or gamepad 🖱️📱⌨️🎮 ([instructions](gamecontrols.md)) (gamepad has basic support and is not fully finished)
 - At game end screen, show reasons for win/loss/draw, add "Review cards" button
-- Optimize AnimatedNumber, Tower/Wall/card anim, lang change, etc.
-- Debounced number input
+- Optimization of: AnimatedNumber (rewritten), Tower/Wall/card anim, tooltip (rewritten), debounced number input (rewritten), lang change, etc.
 - LTR / Arabic support
 - Fixes and improvements to accessibility (a11y)
+- Button & tooltip color change
 - CI update, replaced husky git hooks with custom script
 - Docs update
 - Easter egg when clicking on birds
