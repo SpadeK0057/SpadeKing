@@ -7,22 +7,26 @@ _To ensure you're using the latest version, open the game and press <kbd>Ctrl</k
 <!-- ## v1.6.0 (2025-?-?) (in progress)
 
 
-## v1.5.0 (2025-?-?) (in beta testing phase)
+## v1.5.0 (2025-02-23) (in beta testing phase)
 
-- Upgrade of libraries (react 19, redux 5, rxjs 7.8, etc.), use [React Compiler](https://react.dev/learn/react-compiler) for optimization
+- Major Library changes
+  - Major Upgrade: React 19, Redux 5, RxJS 7.8, etc.
+  - Removed: Webpack and related libs, Yarn, Jest and related libs, Enzyme, Testing Library, MUI, Husky, commitlint, classnames, copy-to-clipboard, some eslint plugins, ts-node, etc.
+  - Added: Bun, Vite, [React Compiler](https://react.dev/learn/react-compiler), clsx, etc.
 - Automatic update (and/or showing notification) of the game in PWA or non PWA
 - Full control with mouse, touch device, keyboard, or gamepad 🖱️📱⌨️🎮 ([instructions](gamecontrols.md)) (gamepad has basic support and is not fully finished)
 - At game end screen, show reasons for win/loss/draw, add "Review cards" button
 - Add scroll bar in window, window layout issue in mobile
 - Optimization of: AnimatedNumber (rewritten), Tower/Wall/card anim, tooltip (rewritten), debounced number input (rewritten), lang change, etc.
 - LTR / Arabic support
+- Fix some bugs including a window load bug and others
 - Fixes and improvements to accessibility (a11y)
 - Button & tooltip color change
 - CI update, replaced husky git hooks with custom script
 - Docs update
 - Easter egg when clicking on birds
 
-## v1.4.0 ([2025-01-25](https://github.com/SpadeK0057/SpadeKing/commit/552bf596a98d403310345efe7afc7c067938d489))
+## v1.4.0 (2025-01-25)
 
 - Fix for iOS 13+ long press to discard a card, landscape notice
 - Disable animation, bold font options
