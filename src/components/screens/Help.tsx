@@ -6,7 +6,7 @@ import { SCREEN_HELP } from '../../constants/ActionTypes'
 import { I18nContext } from '../../i18n/I18nContext'
 import {
   authorUrl,
-  currentVersion,
+  appVersion,
   githubUrl,
   tutorialImageUrl,
 } from '../../constants/devSettings'
@@ -14,72 +14,20 @@ import {
 const Help = () => {
   const _ = useContext(I18nContext)
 
-  const str1 = _.i18n(
-    'Please go to %s to view more information (including %s1), star the repo and follow %s2 there.',
-  )
-
-  const arr1: React.ReactNode[] = str1.split(/(%s\d?)/g)
-
-  arr1.forEach((item, i) => {
-    if (typeof item === 'string' && item.match(/^%s\d?$/)) {
-      switch (item) {
-        case '%s':
-          arr1[i] = (
-            <a
-              key={item}
-              href={githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {_.i18n('the GitHub project page')}
-            </a>
-          )
-          break
-        case '%s1':
-          arr1[i] = (
-            <a
-              key={item}
-              href={tutorialImageUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {_.i18n('an informative tutorial image in English')}
-            </a>
-          )
-          break
-        case '%s2':
-          arr1[i] = (
-            <a
-              key={item}
-              href={authorUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              dir="ltr"
-            >
-              @SpadeK0057
-            </a>
-          )
-          break
-        default:
-          break
-      }
-    }
-  })
-
   return (
     <Window screenActionType={SCREEN_HELP}>
-      <small className="version select-all">v{currentVersion}</small>
+      <small className="version select-all">v{appVersion}</small>
       <p className="description select-text">
-        {_.i18n('SpadeKing') !== 'SpadeKing' && (
-          <>
-            <strong>{_.i18n('SpadeKing')}</strong>
-            <> - </>
-          </>
-        )}
         {_.i18n('DESC')}
       </p>
       <p className="help-text select-text">
-        <strong>{arr1}</strong>
+        <a href={tutorialImageUrl} target="_blank" rel="noopener noreferrer">
+          {_.i18n('an informative tutorial image in English')}
+        </a>
+        {' · '}
+        <a href={githubUrl} target="_blank" rel="noopener noreferrer" dir="ltr">
+          SpadeK0057
+        </a>
       </p>
       <p className="help-text select-text">
         <strong>
