@@ -32,7 +32,7 @@ SOFTWARE.
 
 ### Copyright Notice of the Dependencies
 
-See [dist](https://github.com/arcomage/arcomage.github.io/tree/gh-pages)/\*.js.LICENSE.txt files
+See `dist/LICENSES.txt` after building the project.
 
 ### SVG Animated Birds
 
@@ -62,7 +62,7 @@ Copyright 2011 The Alegreya Project Authors ([GitHub - Alegreya](https://github.
 - https://www.svgrepo.com/svg/27492/mouse CC0 Public Domain
 - https://www.svgrepo.com/svg/29760/press-button CC0 Public Domain
 
-The animations of the button icons, brick.svg, gem.svg, recruit.svg, and the game ending SVGs are developed by Tom Chen and licensed under the [MIT License](#mit-license).
+The animations of the button icons, brick.svg, gem.svg and recruit.svg are developed by Tom Chen and licensed under the [MIT License](#mit-license).
 
 _(\* Uploaded before January 15, 2019, when Pixabay changed the license for all uploaded images and videos from CC0 to the Pixabay License ([2019-01-14](https://web.archive.org/web/20190114121522/https://pixabay.com/) & [2019-01-15](https://web.archive.org/web/20190115202135/https://pixabay.com/) Pixabay homepage archive). As such, these assets should be considered as licensed under CC0.)_
 

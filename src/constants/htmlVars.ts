@@ -5,4 +5,5 @@ export const origTitle = 'SpadeKing'
 export const origDesc =
   'A turn-based strategy card game. Build your tower, defend your walls and compete for resources.'
 
-// for other vars, edit directly in index.html
+// for modification of other vars, edit directly in index.html and assets/logo/manifest.template.ts
+// it's not important but also edit package.json
