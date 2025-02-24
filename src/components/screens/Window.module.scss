@@ -1,0 +1,6 @@
+.logo {
+  @apply m-auto bg-no-repeat bg-center bg-contain;
+  background-image: url('../../../assets/logo/logo.svg');
+  width: min(222px, 54vw);
+  height: clamp(38px, 7vh, 52px);
+}
