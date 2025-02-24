@@ -7,11 +7,11 @@ _To ensure you're using the latest version, open the game and press <kbd>Ctrl</k
 <!-- ## v1.6.0 (2025-?-?) (in progress)
 
 
-## v1.5.0 (2025-02-23) (in beta testing phase)
+## v1.5.0 (2025-02-25) (in beta testing phase)
 
 - Major Library changes
   - Major Upgrade: React 19, Redux 5, RxJS 7.8, etc.
-  - Removed: Webpack and related libs, Yarn, Jest and related libs, Enzyme, Testing Library, MUI, Husky, commitlint, classnames, copy-to-clipboard, some eslint plugins, ts-node, etc.
+  - Removed: Webpack and related libs, Yarn, JSS, Jest and related libs, Enzyme, Testing Library, MUI, Husky, commitlint, classnames, copy-to-clipboard, some eslint plugins, ts-node, some polyfills (including pwacompat),etc.
   - Added: Bun, Vite, [React Compiler](https://react.dev/learn/react-compiler), clsx, etc.
 - Automatic update (and/or showing notification) of the game in PWA or non PWA
 - Full control with mouse, touch device, keyboard, or gamepad 🖱️📱⌨️🎮 ([instructions](gamecontrols.md)) (gamepad has basic support and is not fully finished)
