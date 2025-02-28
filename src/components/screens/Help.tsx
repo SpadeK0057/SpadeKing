@@ -3,15 +3,17 @@ import MultilineText from '@/components/special/MultilineText'
 import { SCREEN_HELP } from '@/constants/ActionTypes'
 import { appVersion, githubUrl, tutorialImageUrl } from '@/constants/devSettings'
 import { I18nContext } from '@/i18n/I18nContext'
+import cl from '@/utils/clarr'
 import Window from './Window'
+import styles from './Window.module.scss'
 
 const Help = () => {
   const _ = useContext(I18nContext)
 
   return (
     <Window screenActionType={SCREEN_HELP}>
-      <small className="version select-all">v{appVersion}</small>
-      <p className="description select-text">
+      <small className={cl(styles.version, 'select-all')}>v{appVersion}</small>
+      <p className={cl(styles.description, 'select-text')}>
         {_.i18n('DESC')}
       </p>
       <p className="help-text select-text">
