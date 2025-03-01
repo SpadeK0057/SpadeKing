@@ -14,7 +14,7 @@ export default (
   action$.pipe(
     ofType(CHECK_SURRENDER),
     withLatestFrom(state$),
-    mergeMap(([action, state]) => {
+    mergeMap(([_action, state]) => {
       // if multiplayer mode, don't check surrender, user should manually start a new game
       if (state.multiplayer.on) {
         return EMPTY
