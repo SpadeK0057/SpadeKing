@@ -3,6 +3,12 @@
   "version": "1.5.0-beta.17",
   "type": "module",
   "description": "A turn-based strategy card game. Build your tower, defend your walls and compete for resources.",
+  "maintainers": ["SpadeK0057 <romanpodolski363@gmail.com>"],
+  "license": "MIT",
+  "homepage": "https://spadek0057.github.io/",
+  "bugs": {
+    "url": "https://github.com/SpadeK0057/SpadeKing/issues"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/SpadeK0057/SpadeKing.git"
@@ -41,10 +47,7 @@
     "tool:reduxreducers": "bun ./tools/redux-reducers",
     "linecount": "sloc src tools __test__"
   },
-  "homepage": "https://spadek0057.github.io/",
   "keywords": ["spadeking", "strategy", "card game", "react", "webrtc"],
-  "maintainers": ["SpadeK0057 <romanpodolski363@gmail.com>"],
-  "license": "MIT",
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
