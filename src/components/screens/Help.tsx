@@ -1,9 +1,13 @@
+import cl from 'clarr'
 import React, { useContext } from 'react'
 import MultilineText from '@/components/special/MultilineText'
 import { SCREEN_HELP } from '@/constants/ActionTypes'
-import { appVersion, githubUrl, tutorialImageUrl } from '@/constants/devSettings'
+import {
+  appVersion,
+  githubUrl,
+  tutorialImageUrl,
+} from '@/constants/devSettings'
 import { I18nContext } from '@/i18n/I18nContext'
-import cl from '@/utils/clarr'
 import Window from './Window'
 import styles from './Window.module.scss'
 
@@ -13,9 +17,7 @@ const Help = () => {
   return (
     <Window screenActionType={SCREEN_HELP}>
       <small className={cl(styles.version, 'select-all')}>v{appVersion}</small>
-      <p className={cl(styles.description, 'select-text')}>
-        {_.i18n('DESC')}
-      </p>
+      <p className={cl(styles.description, 'select-text')}>{_.i18n('DESC')}</p>
       <p className="help-text select-text">
         <a href={tutorialImageUrl} target="_blank" rel="noopener noreferrer">
           {_.i18n('an informative tutorial image in English')}
