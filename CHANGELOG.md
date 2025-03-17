@@ -7,7 +7,7 @@ _To ensure you're using the latest version, open the game and press <kbd>Ctrl</k
 <!-- ## v2.1.0 (202?-?-?) (in progress)
 
 
-## v2.0.0 (2025-03-17)
+## v2.0.0 ([2025-03-17](https://github.com/SpadeK0057/SpadeKing/commit/2d326ce3a3162c3d25e148493da9e11088d04b86))
 
 - Optimization of: images (better upscale with [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan), better minification with [squoosh](https://github.com/GoogleChromeLabs/squoosh)), AnimatedNumber (rewritten), Tower/Wall/Resource/ResourceProd/Card anim and rerenders, tooltip (rewritten), debounced number input (rewritten), lang change, remove useless code in bundle, etc.
 - Major Library changes
