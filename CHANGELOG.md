@@ -4,11 +4,12 @@ _Summary of changes for major & minor releases. For detailed changes, click the 
 
 _To ensure you're using the latest version, open the game and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> to clear the cache and reload the webpage._
 
-<!-- ## v1.6.0 (2025-?-?) (in progress)
+<!-- ## v2.1.0 (202?-?-?) (in progress)
 
 
-## v1.5.0 (2025-02-25) (in beta testing phase)
+## v2.0.0 (2025-03-17)
 
+- Optimization of: images (better upscale with [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan), better minification with [squoosh](https://github.com/GoogleChromeLabs/squoosh)), AnimatedNumber (rewritten), Tower/Wall/Resource/ResourceProd/Card anim and rerenders, tooltip (rewritten), debounced number input (rewritten), lang change, remove useless code in bundle, etc.
 - Major Library changes
   - Major Upgrade: React 19, Redux 5, RxJS 7.8, etc.
   - Removed: Webpack and related libs, Yarn, JSS, Jest and related libs, Enzyme, Testing Library, MUI, Husky, commitlint, Howler, classnames/clsx, copy-to-clipboard, some eslint plugins, ts-node, some polyfills (including pwacompat),etc.
@@ -17,7 +18,6 @@ _To ensure you're using the latest version, open the game and press <kbd>Ctrl</k
 - Full control with mouse, touch device, keyboard, or gamepad 🖱️📱⌨️🎮 ([instructions](gamecontrols.md)) (gamepad has basic support and is not fully finished)
 - At game end screen, show reasons for win/loss/draw, add "Review cards" button
 - Add scroll bar in window, window layout issue in mobile
-- Optimization of: AnimatedNumber (rewritten), Tower/Wall/Resource/ResourceProd/Card anim and rerenders, tooltip (rewritten), debounced number input (rewritten), lang change, remove useless code in bundle, etc.
 - LTR / Arabic support
 - Fix some bugs including a window load bug and others
 - Fixes and improvements to accessibility (a11y)

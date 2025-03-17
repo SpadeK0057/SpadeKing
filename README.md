@@ -22,6 +22,12 @@ For example, if you have four gems and produce two per turn, you can afford a si
 
 ## Technical overview
 
-The web client uses TypeScript and React to render the board. Game state tracks each player?s hand, production, resources, tower and wall. Card effects update that state before the next action. See the scripts in `package.json` for the commands available in this revision.
+The TypeScript client renders the board with React. Redux stores match state, and Redux Observable coordinates actions such as drawing cards, resolving effects and passing the turn. The computer player evaluates moves locally. Online matches exchange actions over WebRTC using PeerJS for connection setup.
+
+Vite builds the client and generates the installable web app. After the first successful load and cache setup, single-player games can run offline.
+
+## Local development
+
+Install Bun, then run `bun install` and `bun dev` from the project root. Open the local address printed by Vite. Run `bun test` for the test suite or `bun run build` to generate the production files in `dist/`.
 
 [SpadeK0057](https://github.com/SpadeK0057)

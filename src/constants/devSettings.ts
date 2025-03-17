@@ -30,7 +30,6 @@ export const canDiscardUndiscardableWhenDDP = false
 export const testLatency: [number, number] = [300, 6000]
 
 export const githubUrl = 'https://github.com/SpadeK0057'
-export const authorUrl = 'https://github.com/SpadeK0057'
 export const tutorialImageUrl = new URL(
   '../../misc/readme_images/manual.jpg',
   import.meta.url,
@@ -38,4 +37,4 @@ export const tutorialImageUrl = new URL(
 
 export const localstorageName = 'spadekingls'
 export const localstorageVersionName = 'spadekingls_ver'
-export const localstorageMinVer = '1.3.0'
+export const localstorageMinVer = '2.0.0'
