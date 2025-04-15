@@ -12,7 +12,7 @@ _To ensure you're using the latest version, open the game and press <kbd>Ctrl</k
 - Optimization of: images (better upscale with [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan), better minification with [squoosh](https://github.com/GoogleChromeLabs/squoosh)), AnimatedNumber (rewritten), Tower/Wall/Resource/ResourceProd/Card anim and rerenders, tooltip (rewritten), debounced number input (rewritten), lang change, remove useless code in bundle, etc.
 - Major Library changes
   - Major Upgrade: React 19, Redux 5, RxJS 7.8, etc.
-  - Removed: Webpack and related libs, Yarn, JSS, Jest and related libs, Enzyme, Testing Library, MUI, Husky, commitlint, Howler, classnames/clsx, copy-to-clipboard, some eslint plugins, ts-node, some polyfills (including pwacompat),etc.
+  - Removed: Webpack and related libs, Yarn, JSS, Jest and related libs, Enzyme, Testing Library, MUI, Husky, commitlint, Howler, classnames/clsx, copy-to-clipboard, some eslint plugins, ts-node, some polyfills (including pwacompat), etc.
   - Added: Bun, Vite, [React Compiler](https://react.dev/learn/react-compiler), etc.
 - Automatic update (and/or showing notification) of the game in PWA or non PWA
 - Full control with mouse, touch device, keyboard, or gamepad 🖱️📱⌨️🎮 ([instructions](gamecontrols.md)) (gamepad has basic support and is not fully finished)
