@@ -23,12 +23,7 @@ const CardRes = ({ n }: PropType) => {
 
   return (
     <div className={styles.resall}>
-      <div
-        className={cl(
-          styles.resbg,
-          [styles.brick, styles.gem, styles.recruit][type],
-        )}
-      ></div>
+      <div className={styles.resbg}></div>
       <div
         className={cl(styles.cost, 'el-number')}
         {...tooltipAttrs(cardTooltip, undefined, { noTouch: true })}

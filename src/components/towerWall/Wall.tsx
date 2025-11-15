@@ -43,7 +43,7 @@ const Wall = ({ isOpponent = false }: PropType) => {
     <div
       className={cl(styles.main, isOpponent ? styles.opponent : styles.player)}
       style={{
-        width: `calc(${calcBaseRatio(height)} * 72 + 1rem * 2)`,
+        width: `calc(${calcBaseRatio(height)} * 108 + 1rem * 2)`,
       }}
     >
       <div ref={wallNBearer} className={styles.wallnbearer}>
@@ -55,10 +55,10 @@ const Wall = ({ isOpponent = false }: PropType) => {
           aria-hidden={true}
         >
           <div
-            className={cl(styles.wallbody, 'pixelated')}
+            className={styles.wallbody}
             style={{
               height: `calc(${heightByCurrent(height, '1')})`,
-              width: `calc(${calcBaseRatio(height)} * 72)`,
+              width: `calc(${calcBaseRatio(height)} * 108)`,
             }}
           ></div>
         </div>

@@ -75,7 +75,7 @@ const Tower = ({ isOpponent = false, goal }: PropType) => {
             }}
           >
             <div
-              className={cl(styles.towerbodytop, 'pixelated')}
+              className={styles.towerbodytop}
               style={{
                 top: `calc(0px - ${calcWidth(height)} / 204 * 282 + 1px)`,
                 left: `calc(0px - ${calcPaddingX(height)})`,
@@ -84,7 +84,7 @@ const Tower = ({ isOpponent = false, goal }: PropType) => {
                 height: `calc(${calcWidth(height)} / 204 * 282)`,
               }}
             ></div>
-            <div className={cl(styles.towerbodybg, 'pixelated')}></div>
+            <div className={styles.towerbodybg}></div>
           </div>
         </div>
         <div className={styles.numberouterwrapper}>

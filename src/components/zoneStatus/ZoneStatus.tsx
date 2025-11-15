@@ -35,7 +35,7 @@ const ZoneStatus = () => {
 
   return (
     <div className={cl(styles.main, size.narrowMobile ? 'h-1/2' : 'h-2/3')}>
-      <div className={cl(styles.mainbg, 'pixelated')}></div>
+      <div className={styles.mainbg}></div>
 
       <div className={styles.side}>
         <Status playerName={isIdConnected ? tempPlayerName : playerName} />

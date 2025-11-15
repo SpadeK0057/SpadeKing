@@ -1,6 +1,6 @@
 {
   "name": "spadeking",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "type": "module",
   "description": "A turn-based strategy card game. Build your tower, defend your walls and compete for resources.",
   "maintainers": ["SpadeK0057 <romanpodolski363@gmail.com>"],

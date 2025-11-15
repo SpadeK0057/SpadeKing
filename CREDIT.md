@@ -1,10 +1,10 @@
 # SpadeKing credits and licenses
 
-SpadeKing is maintained by [SpadeK0057](https://github.com/SpadeK0057). The original code is credited below. The new landscape, crowned spade, card back and interface graphics were created for this edition. The remaining original game illustrations, text and audio retain their respective copyrights.
+SpadeKing is maintained by [SpadeK0057](https://github.com/SpadeK0057). The original code is credited below. The new landscape, crowned spade, forts, walls, card illustrations, resource scenes and interface graphics were created for this edition. The remaining original game illustrations, text and audio retain their respective copyrights.
 
 ## MIT License
 
-Copyright (c) Tom Chen (tomchen.org)
+Copyright (c) 2026 SpadeK0057
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

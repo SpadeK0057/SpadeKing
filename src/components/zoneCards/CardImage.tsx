@@ -26,7 +26,7 @@ const CardImage = ({ n, discarded = false }: PropType) => {
         style={{
           backgroundImage: `url(${getImageUrl(n)})`,
         }}
-        className={cl(styles.imageholder, 'pixelated')}
+        className={styles.imageholder}
       ></div>
       {discarded && (
         <div className={cl(styles.discarded, 'el-text')}>

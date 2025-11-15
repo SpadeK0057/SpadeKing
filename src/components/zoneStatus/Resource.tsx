@@ -115,10 +115,7 @@ const Resource = ({ type, isOpponent }: PropType) => {
         )}
         data-tooltip-content-template={resProdTooltip}
       >
-        <div
-          className={cl(styles.resimgholder, 'pixelated')}
-          aria-hidden={true}
-        ></div>
+        <div className={styles.resimgholder} aria-hidden={true}></div>
         <div
           className={cl(styles.prod, 'fatnumber', 'el-number')}
           style={{

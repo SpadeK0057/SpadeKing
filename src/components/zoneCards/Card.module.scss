@@ -23,29 +23,17 @@ $cardGradient: linear-gradient(
   transition-property: opacity, transform, left, top;
   transition-timing-function: ease-in-out;
   transition-duration: #{$cardTransitionDuration}ms;
-
-  // &.red {}
-  // &.blue {}
-  // &.green {}
 }
 
 .cardname {
-  @apply m-1 shadow text-center tracking-tight font-semibold;
+  @apply absolute flex items-center justify-center font-bold;
 
-  height: calc(var(--cardwidth) * 0.094 * 1.1);
-  line-height: calc(var(--cardwidth) * 0.094 * 1.1);
-
-  .red & {
-    @apply bg-rose-200;
-  }
-
-  .blue & {
-    @apply bg-sky-200;
-  }
-
-  .green & {
-    @apply bg-emerald-200;
-  }
+  inset: 1.5% 3% auto;
+  height: 12%;
+  color: #fff3d3;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-shadow: 0 1px 2px #130e10;
 }
 
 .isflipped {
@@ -59,40 +47,41 @@ $cardGradient: linear-gradient(
   transform-origin: center right;
 }
 
+.red {
+  --enamel: #942e31;
+  --rim: #4b131e;
+  --glint: #f58765;
+}
+
+.blue {
+  --enamel: #245690;
+  --rim: #102445;
+  --glint: #71caee;
+}
+
+.green {
+  --enamel: #196049;
+  --rim: #082f2b;
+  --glint: #6ed2a4;
+}
+
 .cardfront {
-  @apply absolute top-0 bottom-0 left-0 right-0 rounded;
+  @apply absolute inset-0;
 
+  border-radius: calc(var(--cardwidth) * 0.055);
+  background: linear-gradient(
+    110deg,
+    var(--rim),
+    var(--enamel) 45%,
+    var(--rim)
+  );
   box-shadow:
-    inset 0 0 0 2px #513a20,
-    inset 0 0 0 3px #f6d796;
-  background-image: url('@assets/img/noise.webp');
+    inset 0 0 0 1px #412816,
+    inset 0 0 0 2px #f1c47b,
+    inset 0 0 0 3px var(--rim),
+    0 4px 9px #020e1a99;
   backface-visibility: hidden;
-  will-change: transform, left, top;
-  transition-property: opacity, transform, left, top;
-  transition-timing-function: ease-in-out;
-  transition-duration: #{$cardTransitionDuration}ms;
-
-  .red & {
-    @apply bg-rose-300;
-  }
-
-  .blue & {
-    @apply bg-sky-300;
-  }
-
-  .green & {
-    @apply bg-emerald-300;
-  }
-
-  &::before {
-    width: 100%;
-    height: 100%;
-    position: absolute;
-    top: 0;
-    left: 0;
-    content: '';
-    background: $cardGradient;
-  }
+  transition: opacity #{$cardTransitionDuration}ms ease-in-out;
 }
 
 .unusableopacity {
@@ -144,14 +133,16 @@ $cardGradient: linear-gradient(
 }
 
 .imagewrapper {
-  @apply relative m-1 shadow bg-no-repeat bg-cover bg-center;
+  @apply absolute overflow-hidden;
 
-  // width: calc(100% - 0.25rem * 2),
-  height: calc((100% / 63 * 47 - 0.5rem) / 22 * 13);
+  inset: 13.5% 4% auto;
+  height: 39%;
+  border-radius: 3% 3% 0 0;
+  box-shadow: 0 0 0 1px #e6b870;
 }
 
 .imageholder {
-  @apply w-full h-full bg-cover;
+  @apply w-full h-full bg-center bg-cover;
 }
 
 .discarded {
@@ -161,48 +152,69 @@ $cardGradient: linear-gradient(
 }
 
 .text {
-  @apply m-2 flex flex-wrap items-center justify-center;
+  @apply absolute flex items-center justify-center;
 
-  // width: calc(100% - 0.25rem * 2),
-  height: calc(
-    100% - (var(--cardwidth) * 0.094 * 1.1 + 0.25rem + 0.25rem) -
-      (0.5rem + 0.5rem) - (100% / 63 * 47 - 0.5rem) / 22 * 13
-  );
+  inset: 53.5% 4% 4%;
+  padding: 2% 4%;
+  background-color: #f5e6bf;
+  background-image:
+    linear-gradient(100deg, #98591a21, transparent 40%, #98591a1a),
+    url('@assets/img/noise.webp');
+  color: #201913;
+  border-radius: 0 0 5% 5%;
+  box-shadow: inset 0 0 0 1px #e2b77a;
 }
 
 .textholder {
-  @apply leading-tight break-words text-center;
+  @apply break-words text-center;
+
+  line-height: 1.12;
+  font-size: 0.94em;
+  overflow-wrap: anywhere;
 }
 
 .resall {
-  @apply absolute bottom-1 right-1 text-center font-bold;
+  @apply absolute text-center font-bold;
 
-  width: calc(var(--cardwidth) * 0.2);
-  height: calc(var(--cardwidth) * 0.2);
-  line-height: calc(var(--cardwidth) * 0.2);
+  right: 3%;
+  top: 46%;
+  transform: translateY(-50%);
+  width: calc(var(--cardwidth) * 0.21);
+  height: calc(var(--cardwidth) * 0.21);
 }
 
 .resbg {
-  @apply absolute top-0 left-0 w-full h-full;
+  @apply absolute inset-0 rounded-full;
 
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center center;
-  opacity: $resbgOpacity;
-
-  &.brick {
-    background-image: url('@assets/img/brick.svg');
-  }
-
-  &.gem {
-    background-image: url('@assets/img/gem.svg');
-  }
-
-  &.recruit {
-    background-image: url('@assets/img/recruit.svg');
-  }
+  background: linear-gradient(#fff0ac, #a87334 75%, #f8d993);
+  box-shadow: 0 1px 3px #241412;
 }
 
 .cost {
-  @apply absolute top-0 left-0 w-full h-full;
+  @apply absolute flex items-center justify-center rounded-full;
+
+  inset: 9%;
+  font-size: 1.08em;
+  line-height: 1;
+  color: #fff7da;
+  background: radial-gradient(at 45% 20%, var(--enamel), var(--rim));
+  text-shadow: 0 1px 2px #190e08;
+  box-shadow: inset 0 1px 2px var(--glint);
+}
+
+.cardfront.unusableopacity {
+  opacity: 1;
+
+  .imageholder {
+    filter: saturate(0.35) brightness(0.67);
+  }
+
+  .cost {
+    color: #ffc1af;
+    background: #441b24;
+  }
+
+  .text {
+    background-color: #cabfa7;
+  }
 }
