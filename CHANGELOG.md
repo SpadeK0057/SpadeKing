@@ -1,11 +1,12 @@
 # Changelog for [SpadeKing](https://spadek0057.github.io/)
 
-_Summary of changes for major & minor releases. For detailed changes, click the version number links below to view a comparison containing a list of git commit messages, or check the issue & PR pages._
+Release highlights by version.
 
 _To ensure you're using the latest version, open the game and press <kbd>Ctrl</kbd> + <kbd>F5</kbd> to clear the cache and reload the webpage._
 
-<!-- ## v2.1.0 (202?-?-?) (in progress)
+## v2.1.0 (202?-?-?) (in progress)
 
+- Hungarian translation
 
 ## v2.0.0 (2025-03-17)
 
